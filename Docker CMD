@@ -1,0 +1,69 @@
+ 1 docker --version
+   2 docker --info
+   3 docker info
+   4 docker version
+   5 clear
+   6 docker pull alpine
+   7 docker images
+   8 docker pull alpine:3.21
+   9 docker images
+  10 docker pull ubuntu
+  11 docker pull redis
+  12 docker pull redis:8.0.0
+  13 docker images
+  14 docker ps -a
+  15 docker run alpine
+  16 docker ps -a
+  17 docker run ubuntu
+  18 docker ps -a
+  19 docker rename amazing_jang ubuntu-container
+  20 docker ps -a
+  21 docker run --name=alpine-container alpine:3.21
+  22 docker ps -a
+  23 docker images
+  24 docker run nginx
+  25 docker run -d nginx
+  26 docker ps -a
+  27 clear
+  28 ...
+  29 docker ps -a
+  30 docker run -d -it --name=alpine-c51665 alpine:3.18
+  31 docker ps
+  32 docker ps -a
+  33 docker ps
+  34 docker ps
+  35 docker ps
+  36 docker run -dit --name=redis-c516  redis:latest
+  37 docker ps
+  38 docker ps
+  39 docker ps
+  40 docker run -it --name=ubuntu ubuntu
+  41 docker ps
+  42 docker inspect fa
+  43 docker ps
+  44 docker inspect alpine-c51665
+  45 docker ps
+  46 docker pause fa
+  47 docker ps
+  48 docker unpause fa
+  49 docker ps
+  50 clear
+  51 docker images
+  52 docker ps
+  53 docker stop fa ef 99
+  54 docker ps
+  55 docker rm fa ef 99
+  56 docker ps -a
+  57 docker rm b6 0c f6 48 80
+  58 docker ps -a
+  59 docker images
+  60 docker rmi d6 a0 a8 ad 80
+  61 docker images
+  62 docker rmi alpine
+  63 docker images
+  64 docker rmi ubuntu
+  65 docker rmi redis
+  66 docker images
+  67 docker rmi redis alpine
+  68 docker rmi d6 ad
+
